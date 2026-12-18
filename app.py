@@ -73,6 +73,50 @@ st.markdown(
         color: #64748b;
         font-size: 13px;
     }
+    /* Main text visibility */
+.stApp {
+    color: #172554 !important;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: #172554 !important;
+    font-weight: 700 !important;
+}
+
+/* Paragraph and normal text */
+.stMarkdown p,
+.stText,
+.stCaption {
+    color: #334155 !important;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] * {
+    color: #1e293b;
+}
+
+/* Metric labels and values */
+div[data-testid="stMetric"] label {
+    color: #334155 !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #172554 !important;
+}
+
+/* Input labels */
+.stSelectbox label,
+.stMultiSelect label,
+.stSlider label,
+.stTextInput label {
+    color: #172554 !important;
+}
+
+/* Dataframe text */
+.stDataFrame {
+    color: #172554 !important;
+}
     </style>
     """,
     unsafe_allow_html=True
